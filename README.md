@@ -45,7 +45,7 @@ For Starfield Creation Engine 2 and xEdit scripting skills, see **[Starfield-AI-
 | Project | Version | What It Does |
 | :--- | :--- | :--- |
 | **[airun](https://github.com/kalgsto/airun)** | `v1.0.0` | Wraps PowerShell 7 and Bash/Zsh commands to log exact inputs and redacted outputs to disk before execution. |
-| **[Daily Reflection for AI Agents](https://github.com/kalgsto/daily-reflection-ai-agents)** | `v1.0.3` | Architecture guide showing how to improve everyday AI assistants with offline reflection instead of custom agents. [Read live](https://kalgsto.github.io/daily-reflection-ai-agents/). |
+| **[Daily Reflection for AI Agents](https://github.com/kalgsto/daily-reflection-ai-agents)** | `v1.1.0` | Architecture guide showing how to improve everyday AI assistants with offline reflection instead of custom agents. [Read live](https://kalgsto.github.io/daily-reflection-ai-agents/). |
 | **[AI Cryptanalysis & 2027 PQC Sprint](https://github.com/kalgsto/ai-cryptanalysis-pqc-2027)** | `v1.3.1` | Daily-updated primary-source briefing separating real AI cryptography news from rumors and tracking 2027 CA cutoffs. [Read live](https://kalgsto.github.io/ai-cryptanalysis-pqc-2027/). |
 | **[Gemini Full Session Exporter](https://github.com/kalgsto/Gemini-Full-Session-Exporter)** | `v1.4.0` | Browser userscript that exports full Gemini chats (including thoughts and images) to dark-first HTML, PDF, or JSON with 1-click privacy redaction. |
 | **[Discord DOM Scroll Capture](https://github.com/kalgsto/discord-dom-capture)** | `v2.0.1` | Zero-API browser userscript that captures Discord channels into AI-ready Markdown and searchable offline HTML archives. |
