@@ -1,51 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="title desc">
-  <title id="title">kalgsto - AI Agent Workflows, Developer Tools, and Starfield Engineering</title>
-  <desc id="desc">Light-theme GitHub profile header banner for kalgsto showing three core engineering pillars: AI Agent Workflows, Deterministic CLI and Web Tools, and Starfield C++ and Rust Tooling.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">RealFearTheReaper - AI Agent Harnesses, Security Triage, and Developer Tools</title>
+  <desc id="desc">Light-theme GitHub profile header banner for RealFearTheReaper showing three engineering pillars: Portable AI Agent Skills, Security Triage and CLI Tools, and Starfield C++ and Rust Utilities.</desc>
   <defs>
-    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d0d7de" stroke-width="0.7" stroke-opacity="0.55"/>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#d0d7de" stroke-width="0.7" stroke-opacity="0.55"/>
     </pattern>
     <linearGradient id="accent-bar-light" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0969da"/>
-      <stop offset="55%" stop-color="#1a7f37"/>
+      <stop offset="52%" stop-color="#1a7f37"/>
       <stop offset="100%" stop-color="#9a6700"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="240" rx="12" fill="#f6f8fa"/>
-  <rect width="1200" height="240" rx="12" fill="url(#grid-light)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="11.25" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent-bar-light)"/>
+  <rect width="920" height="220" rx="12" fill="#f6f8fa"/>
+  <rect width="920" height="220" rx="12" fill="url(#grid-light)"/>
+  <rect x="0.75" y="0.75" width="918.5" height="218.5" rx="11.25" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="0" y="0" width="920" height="4" rx="2" fill="url(#accent-bar-light)"/>
 
   <!-- Left Identity Block -->
-  <text x="48" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#0969da" letter-spacing="1.4">GITHUB.COM/KALGSTO</text>
-  <text x="48" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1f2328" letter-spacing="-0.6">AI Agent Workflows &amp; Reliable Tools</text>
-  <text x="48" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#59636e">Portable agent skills, write-first terminal logging, offline web archives, and Starfield C++ / Rust utilities.</text>
+  <text x="36" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#0969da" letter-spacing="1.1">GITHUB.COM/REALFEARTHEREAPER  &#183;  FEARTHEREAPER.DEV</text>
+  <text x="36" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" letter-spacing="-0.5">AI Agent Harnesses &amp; Reliable Tools</text>
+  <text x="36" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#57606a">Portable agent skills, morning security triage, write-first CLI loggers, and Starfield tools.</text>
 
-  <!-- Three Pillar Chips -->
-  <g transform="translate(48, 174)">
-    <rect x="0" y="0" width="248" height="36" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="18" cy="18" r="4.5" fill="#0969da"/>
-    <text x="32" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">AI Agent Skills &amp; Harnesses</text>
+  <!-- Three Numbered Grayscale-Safe Pillar Chips -->
+  <g transform="translate(36, 152)">
+    <rect x="0" y="0" width="204" height="36" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <text x="12" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0969da" font-variant-numeric="tabular-nums">01</text>
+    <line x1="34" y1="9" x2="34" y2="27" stroke="#d0d7de" stroke-width="1"/>
+    <text x="43" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#1f2328">AI Skills &amp; Harnesses</text>
 
-    <rect x="262" y="0" width="266" height="36" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="280" cy="18" r="4.5" fill="#1a7f37"/>
-    <text x="294" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">CLI Loggers &amp; Offline Archives</text>
+    <rect x="214" y="0" width="212" height="36" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <text x="226" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1a7f37" font-variant-numeric="tabular-nums">02</text>
+    <line x1="248" y1="9" x2="248" y2="27" stroke="#d0d7de" stroke-width="1"/>
+    <text x="257" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Security &amp; CLI Tools</text>
 
-    <rect x="542" y="0" width="276" height="36" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="560" cy="18" r="4.5" fill="#9a6700"/>
-    <text x="574" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Starfield C++ / Rust / VS Code</text>
+    <rect x="436" y="0" width="214" height="36" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <text x="448" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#9a6700" font-variant-numeric="tabular-nums">03</text>
+    <line x1="470" y1="9" x2="470" y2="27" stroke="#d0d7de" stroke-width="1"/>
+    <text x="479" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Starfield C++ / Rust</text>
   </g>
 
-  <!-- Right Minimal Architecture Glyph -->
-  <g transform="translate(960, 46)">
-    <rect x="0" y="0" width="192" height="148" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#59636e">PUBLIC ECOSYSTEM</text>
-    <line x1="16" y1="38" x2="176" y2="38" stroke="#d0d7de" stroke-width="1"/>
-    <text x="16" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#1f2328">14</text>
-    <text x="48" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#59636e">Public Repos</text>
-    <text x="16" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#0969da">08</text>
-    <text x="48" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#59636e">Shared AI Skills</text>
-    <text x="16" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#1a7f37">02</text>
-    <text x="48" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#59636e">Live Web Briefings</text>
+  <!-- Right Evergreen Engineering Posture Rail -->
+  <g transform="translate(698, 34)">
+    <rect x="0" y="0" width="190" height="154" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#57606a" letter-spacing="0.4">ENGINEERING POSTURE</text>
+    <line x1="16" y1="40" x2="174" y2="40" stroke="#d0d7de" stroke-width="1"/>
+    <text x="16" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1f2328">MIT</text>
+    <text x="54" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606a">Open-Source Core</text>
+    <text x="16" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#0969da">MCP</text>
+    <text x="54" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606a">SEP-2640 &amp; FastMCP</text>
+    <text x="16" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#1a7f37" font-variant-numeric="tabular-nums">0</text>
+    <text x="54" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606a">Trackers / Ads</text>
   </g>
 </svg>
