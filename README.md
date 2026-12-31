@@ -7,6 +7,8 @@ I build practical tools that keep AI assistants grounded, morning security triag
 
 My work spans **portable AI agent skills**, **live security and CLI/browser tools**, and **Starfield utilities** in C++, Rust, and VS Code.
 
+**Pro Tools & Starter Kits:** [FearTheReaper Storefront](https://fearthereaper.dev) · **Voluntary Tip Jar:** [Support Open-Source & Modding Work on Ko-fi](https://ko-fi.com/realfearthereaper)
+
 ## Live Web Consoles & Primary-Source Briefings
 
 Zero-login, zero-tracker operational consoles and primary-source technical briefings built for fast reading and grayscale printing:
@@ -88,3 +90,8 @@ Alongside local-first tools, I operate a production **SEP-2640 Streamable-HTTP `
 - **AI, Edge & Automation:** Model Context Protocol (SEP-2640 Streamable-HTTP & FastMCP / FastAPI), Cloudflare Workers & KV, Google Cloud Run, Gemini, Google Antigravity, GitHub Actions, Playwright
 - **Languages & UI:** PowerShell 7, Python, Rust (`egui` / Tauri), C++23 (SFSE / CommonLibSF), JavaScript, HTML/CSS (OKLCH / WCAG 2.2 AA)
 - **Data & Reverse Engineering:** SQLite (FTS5), Ghidra, xEdit / SF1Edit
+
+## Storefront & Open-Source Tip Jar
+
+- **Pro Tools & Starter Kits:** Hosted CleanRoom Share licenses and agent harness kits are available at **[fearthereaper.dev](https://fearthereaper.dev)**.
+- **Voluntary Tip Jar:** Free MIT tools and Starfield mods never gate features—optional zero-perk tips are welcome on **[Ko-fi](https://ko-fi.com/realfearthereaper)**.
